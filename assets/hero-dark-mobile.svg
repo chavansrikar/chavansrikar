@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="86" viewBox="0 0 360 86" role="img" aria-label="Software Engineer · AI Systems Builder. Real-World Problem Solver.">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="86" viewBox="0 0 360 86" role="img" aria-label="AI-Native Software Engineer. Building intelligent software, exploring hardware, turning ideas into working systems.">
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#A5B4FF"/><stop offset="50%" stop-color="#5EEAD4"/><stop offset="100%" stop-color="#A5B4FF"/>
     </linearGradient>
   </defs>
-  <text x="180" y="31" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="url(#accent)">Software Engineer · AI Systems Builder</text>
-  <text x="180" y="53" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" fill="#8B93FF">Real-World Problem Solver</text>
+  <text x="180" y="31" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="url(#accent)">AI-Native Software Engineer</text>
+  <text x="180" y="53" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10" fill="#8B93FF">Intelligent software · hardware · working systems</text>
   <rect x="100" y="68" width="160" height="3" rx="1.5" fill="#8B93FF"/>
 </svg>

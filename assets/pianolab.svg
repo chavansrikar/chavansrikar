@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-label="PianoLab keyboard and waveform diagram: physical keyboard input into a Web Audio synthesis engine">
+  <g fill="none" stroke="#5B4FE0" stroke-width="2" opacity="0.9">
+    <path d="M40 96 C 90 96, 90 32, 140 32 S 190 96, 240 96 S 290 32, 340 32 S 390 96, 440 96 S 490 32, 540 32 S 590 96, 640 96 S 690 56, 760 56"/>
+  </g>
+  <g fill="#5B4FE0" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1">
+    <text x="40" y="22">KEYBOARD / TOUCH</text>
+    <text x="760" y="22" text-anchor="end">AUDIO CLOCK → OSCILLATORS → OUTPUT</text>
+  </g>
+  <g>
+    <rect x="40" y="110" width="720" height="56" rx="4" fill="none" stroke="#0F766E" stroke-width="2"/>
+    <g fill="none" stroke="#0F766E" stroke-width="2">
+      <path d="M130 110 V166 M220 110 V166 M310 110 V166 M400 110 V166 M490 110 V166 M580 110 V166 M670 110 V166"/>
+    </g>
+    <g fill="#4338CA">
+      <rect x="98" y="110" width="26" height="34" rx="2"/>
+      <rect x="188" y="110" width="26" height="34" rx="2"/>
+      <rect x="368" y="110" width="26" height="34" rx="2"/>
+      <rect x="458" y="110" width="26" height="34" rx="2"/>
+      <rect x="548" y="110" width="26" height="34" rx="2"/>
+      <rect x="728" y="110" width="26" height="34" rx="2"/>
+    </g>
+    <g fill="#0F766E" font-family="DejaVu Sans Mono, monospace" font-size="10" text-anchor="middle">
+      <text x="85" y="158">A</text><text x="175" y="158">S</text><text x="265" y="158">D</text>
+      <text x="355" y="158">F</text><text x="445" y="158">G</text><text x="535" y="158">H</text>
+      <text x="625" y="158">J</text><text x="715" y="158">K</text>
+    </g>
+  </g>
+</svg>
